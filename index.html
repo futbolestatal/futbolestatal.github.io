@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torneo Secretaria de Salud | Preestatal</title>
+    
+    <link rel="icon" type="image/png" href="images/logo 1.png">
+    <link rel="stylesheet" href="styles.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo"><img src="images/logo 2.png" alt="Logo Secretaria de Salud"> Secretaria de Salud | Preestatal</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#equipos">Grupos</a></li>
+                <li><a href="#calendario">Eliminatoria</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#patrocinadores">Patrocinadores</a></li>
+                
+                <li class="social-nav-mobile">
+                    <div class="social-nav">
+                        <a href="https://www.facebook.com/share/1P8w4mJ6cT/?mibextid=wwXIfr" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/liga_de_fut_6_ssa?igsh=MWh0dmgxMWg3bTh5YQ==" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </li>
+                </ul>
+
+            <button class="menu-toggle" aria-label="Abrir menú" id="menuToggleBtn">&#9776;</button>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <div class="main-slider-container">
+            <div class="main-slider" id="mainSlider">
+                <div class="main-slide"><img src="images/portada1.png" alt="Banner del torneo 1"><div class="overlay"></div><h1>🏆 Secretaria de Salud | Preestatal Año 5 🏆</h1><p>El desafío más emocionante del año</p><p>🗓️ Viernes, 17 de Octubre</p></div>
+                <div class="main-slide"><img src="images/portada2.png" alt="Banner del torneo 2"><div class="overlay"></div><h1>8 Equipos, 1 Campeón</h1><p>Formato de Grupos y Eliminatoria Directa</p></div>
+                <div class="main-slide"><img src="images/portada3.png" alt="Banner del torneo 3"><div class="overlay"></div><h1>Canchas del Polideportivo</h1><p>¡Vive la pasión del fútbol!</p><p style="font-size: 1em; color: white;">#Preestatal año 2025</p></div>
+            </div>
+            
+            <button class="slider-control prev" id="sliderPrev" aria-label="Slide anterior">&#10094;</button>
+            <button class="slider-control next" id="sliderNext" aria-label="Siguiente slide">&#10095;</button>
+            </div>
+    </header>
+
+    <main>
+        <section id="countdown-section" class="seccion animate-on-scroll">
+            <h2 id="countdown-title">El Torneo Comienza en:</h2>
+            <div id="countdown-timer">
+                <div class="time-box"><span id="days">00</span> Días</div>
+                <div class="time-box"><span id="hours">00</span> Horas</div>
+                <div class="time-box"><span id="minutes">00</span> Minutos</div>
+                <div class="time-box"><span id="seconds">00</span> Segundos</div>
+            </div>
+        </section>
+        
+        <section id="acerca-torneo" class="seccion animate-on-scroll">
+            <h2>⚽ Acerca del Torneo</h2>
+            <p style="text-align: center; margin-block-end: 30px;" ></p>La <strong>Copa Preestatal año 2025</strong> se juega en un formato rápido y emocionante. Los 8 equipos participantes se dividen en dos grupos (A y B) para una fase inicial. Los dos mejores de cada grupo avanzan a la fase de <strong>Eliminatoria</strong>, buscando el codiciado trofeo.</p>
+            <p style="text-align: center; margin-block-end: 30px;" >Con la finalidad principal de fomentar un entorno saludable y como parte del <strong>"Día Mundial de la Lucha contra el Cáncer de Mama"</strong>, que se conmemora el <strong>19 de OCTUBRE</strong>, fecha importante
+               para crear conciencia sobre la detección temprana, promover la sensibilización y el apoyo para tratamientos oportunos y efectivos.</p>
+        </section>
+
+        <section id="equipos" class="seccion animate-on-scroll">
+            <h2>👥 Fase de Grupos</h2>
+            <div class="grupos-container">
+                <div class="grupo-card"><h3>Grupo A</h3><ul id="grupo-a-lista"></ul></div>
+                <div class="grupo-card"><h3>Grupo B</h3><ul id="grupo-b-lista"></ul></div>
+            </div>
+        </section>
+
+        <section id="calendario" class="seccion animate-on-scroll">
+            <h2>🗓️ Fase Eliminatoria</h2>
+            <div class="tabs">
+                <button class="tab-link active" data-tab="cuartos">Cuartos de Final</button>
+                <button class="tab-link" data-tab="semifinales">Semifinales</button>
+                <button class="tab-link" data-tab="final">Final</button>
+            </div>
+            <div id="cuartos" class="tab-content active"><div class="ronda" id="cuartos-ronda"></div></div>
+            <div id="semifinales" class="tab-content"><div class="ronda" id="semifinales-ronda"></div></div>
+            <div id="final" class="tab-content">
+                <div class="ronda" id="final-ronda"></div>
+            </div>
+        </section>
+        
+        <section id="patrocinadores" class="seccion animate-on-scroll">
+            <h2>🤝 Nuestros Patrocinadores</h2>
+            <p style="text-align: center; margin-block-end: 30px;">Gracias a quienes hacen posible este torneo.</p>
+            <div class="patrocinadores-grid">
+                <div class="patrocinador"><img loading="lazy" src="images/logo.png" alt="Logo Patrocinador B"></div>
+                <div class="patrocinador"><img loading="lazy" src="images/images.png" alt="Logo Patrocinador C"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Torneo Preestatal SSA</h3>
+                <p>La pasión del fútbol se vive en el torneo relámpago más emocionante del año.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Torneo Preestatal Secretaria de Salud. Todos los derechos reservados.</p>
+            <p>Sitio Desarrollado por el Ing. Alberto De Jesus</p>
+        </div>
+    </footer>
+
+    <a href="#" id="scrollTopBtn" title="Volver arriba"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span><img class="lightbox-content" id="lightboxImg" alt="Imagen ampliada de la galería"><a class="lightbox-prev">&#10094;</a><a class="lightbox-next">&#10095;</a>
+        <div class="lightbox-controls"><button id="lightboxPlay"><i class="fa-solid fa-play"></i></button><button id="lightboxPause" style="display:none;"><i class="fa-solid fa-pause"></i></button></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
